@@ -24,6 +24,7 @@ h1 {
 .main-title {
     text-align: left;
     font-size: 96px;
+    margin-bottom: 0px;
 }
 
 @media (max-width: 300px) {
@@ -90,14 +91,21 @@ nav a {
     margin: 64px auto 0 auto;
 }
 
-.index-container {
+.flex-container {
+    display: flex;
+    width: 100%;
+    width: 80%;
+    margin: 0x auto 0 auto;
+}
+
+.container {
   flex: 0 0 50%;
   box-sizing: border-box;
   min-width: 0;
   text-align: left;
 }
 
-.index-container p {
+.container p {
   font-size: 28px;
 }
 
@@ -111,7 +119,11 @@ nav a {
         display: block;
     }
 
-    .index-container p {
+    .flex-container {
+        display: block;
+    }
+
+    .container p {
         font-size: 24px;
         text-align: center;
     }
@@ -143,6 +155,10 @@ nav a {
     height: 100%;
     margin: auto;
     max-width: 662px;
+}
+
+.mobile-img {
+    max-width: 400px;
 }
 
 .project-section{
