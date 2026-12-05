@@ -177,6 +177,18 @@ nav a {
     text-align: left;
 }
 
+.youtube-video{
+    width: 90%;
+    aspect-ratio: 16/9;
+}
+
+@media (min-width: 900px) {
+    .youtube-video{
+        width: 640px;
+        height: 360px;
+    }
+}
+
 footer {
     border: solid;
     border-width: 2px 0 0 0;
