@@ -86,16 +86,14 @@ nav a {
 
 .index-flex-container {
     display: flex;
-    width: 100%;
     width: 80%;
     margin: 64px auto 0 auto;
 }
 
 .flex-container {
     display: flex;
-    width: 100%;
-    width: 80%;
-    margin: 0x auto 0 auto;
+    width: 95%;
+    margin: 0 auto 0 auto;
 }
 
 .container {
@@ -106,7 +104,19 @@ nav a {
 }
 
 .container p {
-  font-size: 28px;
+  font-size: 24px;
+}
+
+.container-centered {
+  flex: 0 0 50%;
+  box-sizing: border-box;
+  min-width: 0;
+  text-align: center;
+}
+
+.container-centered p {
+  font-size: 24px;
+  text-align: center;
 }
 
 @media (max-width: 1420px) {
@@ -165,7 +175,8 @@ nav a {
     border: solid;
     border-width: 2px 0 0 0;
     border-color: red;
-    padding: 0 32px 0 32px;
+    padding: 16px 32px 0 32px;
+    text-align: left;
 }
 
 .project-title{
@@ -175,6 +186,19 @@ nav a {
 
 .project-section p{
     text-align: left;
+}
+
+.inline {
+    display: inline;
+    text-align: left;
+}
+
+.inline h1 {
+    display: inherit;
+}
+
+.inline p {
+    display: inherit;
 }
 
 .youtube-video{
