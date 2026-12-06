@@ -142,8 +142,44 @@ nav a {
   text-align: left;
 }
 
+.fight-news-info {
+    position: relative;
+    border: 2px solid red;
+    clip-path: polygon(
+        0 0,
+        calc(100% - 30px) 0,
+        100% 30px,
+        100% 100%,
+        30px 100%,
+        0 calc(100% - 30px)
+    );
+    padding: 12px;
+}
+
+.fight-news-info::before,
+.fight-news-info::after {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    content: "";
+}
+
+.fight-news-info::before {
+    top: -3px;
+    right: -3px;
+    clip-path: polygon(0 0, 0 14%, 86% 100%, 100% 100%);
+}
+
+.fight-news-info::after {
+    bottom: -3px;
+    left: -3px;
+    clip-path: polygon(0 0, 14% 0, 100% 86%, 100% 100%);
+}
+
 .container p {
   font-size: 24px;
+  padding: 12px;
 }
 
 .container-centered {
@@ -214,7 +250,7 @@ nav a {
     border: solid;
     border-width: 2px 0 0 0;
     border-color: red;
-    padding: 16px 32px 0 32px;
+    padding: 16px 32px 16px 32px;
     text-align: left;
 }
 
@@ -228,8 +264,14 @@ nav a {
 }
 
 .inline {
-    display: inline;
     text-align: left;
+}
+
+@media (min-width: 900px) {
+    .inline {
+        display: inline;
+        text-align: left;
+    }
 }
 
 .inline h1 {
