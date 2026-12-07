@@ -151,7 +151,8 @@ nav a {
 
 .index-flex-container {
     display: flex;
-    width: 80%;
+    justify-content: space-evenly;
+    width: 95%;
     margin: 64px auto 0 auto;
 }
 
