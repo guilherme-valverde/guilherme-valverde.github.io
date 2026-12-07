@@ -287,7 +287,8 @@ nav a {
 }
 
 .project-section p{
-    text-align: left;
+     text-align: justify;
+    justify-content: auto;
 }
 
 .inline {
