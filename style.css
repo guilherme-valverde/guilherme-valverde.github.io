@@ -126,9 +126,15 @@ a {
     justify-content: left;
 }
 
+@media (max-width: 1420px) {
+  .links-container {
+    justify-content: center;
+  }
+}
+
 .links-container a{
-    margin-left: 28px;
-    margin-right: 28px;
+    margin-left: 16px;
+    margin-right: 16px;
 }
 
 .links-container img{
@@ -236,7 +242,7 @@ nav a {
     }
 
     .container p {
-        font-size: 24px;
+        font-size: 16px;
         text-align: center;
     }
 
@@ -394,12 +400,40 @@ nav a {
 .youtube-video{
     width: 90%;
     aspect-ratio: 16/9;
+    margin: auto;
 }
 
-@media (min-width: 900px) {
+.youtube-video-right{
+    width: 90%;
+    aspect-ratio: 16/9;
+    margin: auto;
+}
+
+@media (min-width: 1420px) {
     .youtube-video{
         width: 640px;
         height: 360px;
+    }
+
+    .youtube-video-right{
+        width: 640px;
+        height: 360px;
+        margin-left: auto;
+        display: block;
+    }
+
+    .youtube-video-mobile{
+        visibility: hidden;
+        max-height: 0;
+        margin: 0;
+    }
+}
+
+@media (max-width: 1420px) {
+    .youtube-video-pc{
+        visibility: hidden;
+        max-height: 0;
+        margin: 0;
     }
 }
 
